@@ -1,0 +1,37 @@
+[
+  {
+    "label_ar": "الأردن من أكثر الدول شحا بالمياه في العالم",
+    "value": "أقل من 100 متر مكعب للفرد سنويا",
+    "source_title": "UNICEF Jordan - Water, sanitation and hygiene",
+    "source_url": "https://www.unicef.org/jordan/water-sanitation-and-hygiene",
+    "note": "Jordan’s annual renewable water resources are less than 100 m3 per person."
+  },
+  {
+    "label_ar": "التزويد المائي في المدن",
+    "value": "عادة مرة واحدة أسبوعيا",
+    "source_title": "UNICEF Jordan - Water, sanitation and hygiene",
+    "source_url": "https://www.unicef.org/jordan/water-sanitation-and-hygiene",
+    "note": "In urban areas, water is usually available once a week."
+  },
+  {
+    "label_ar": "الفاقد المائي/المياه غير المحاسَب عليها",
+    "value": "52% بحسب UNICEF، وأكثر من 50% بحسب البنك الدولي",
+    "source_title": "UNICEF Jordan / World Bank",
+    "source_url": "https://www.worldbank.org/en/news/press-release/2023/06/18/estimated-1-6-million-people-in-jordan-to-benefit-from-new-project-to-tackle-jordan-s-water-crisis-and-build-climate-res",
+    "note": "UNICEF estimates NRW at 52%; the World Bank notes over 50% of municipal water is non-revenue water."
+  },
+  {
+    "label_ar": "حصة الفرد التي تعرضها خدمات سلطة المياه",
+    "value": "61 م3/سنة",
+    "source_title": "WAJ Services",
+    "source_url": "https://services.mwi.gov.jo/en",
+    "note": "The per capita share of water decreased to 61 m3/year due to population increase and refugee crises."
+  },
+  {
+    "label_ar": "الضغط المستقبلي على الطلب",
+    "value": "انخفاض إضافي متوقع في نصيب الفرد 30% بحلول 2040",
+    "source_title": "World Bank press release 2023",
+    "source_url": "https://www.worldbank.org/en/news/press-release/2023/06/18/estimated-1-6-million-people-in-jordan-to-benefit-from-new-project-to-tackle-jordan-s-water-crisis-and-build-climate-res",
+    "note": "Climate change and population growth are expected to further reduce per capita water resources availability by 30 percent by 2040."
+  }
+]
